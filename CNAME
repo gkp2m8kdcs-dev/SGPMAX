@@ -1,0 +1,7 @@
+# Replace this line with the custom domain you want to use, e.g.:
+# sgpmax.app
+# 
+# Then add a CNAME record at your DNS provider pointing that domain to
+# <your-github-username>.github.io.
+#
+# If you don't want to use a custom domain, leave this file empty (or delete it).

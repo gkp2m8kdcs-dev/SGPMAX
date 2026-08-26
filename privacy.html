@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="SGPMAX Privacy Policy — all data is stored locally on your device. We do not transmit your financial data to any server." />
+<meta name="theme-color" content="#070B16" />
+<title>Privacy Policy — SGPMAX</title>
+<style>
+  :root {
+    --bg-top: #070B16;
+    --bg-bottom: #0E152A;
+    --card-fill: rgba(255, 255, 255, 0.055);
+    --card-border: rgba(255, 255, 255, 0.09);
+    --text-primary: rgba(255, 255, 255, 0.96);
+    --text-secondary: rgba(255, 255, 255, 0.60);
+    --text-tertiary: rgba(255, 255, 255, 0.35);
+    --gold: #ECC56C;
+    --coral: #FF7E8B;
+    --mint: #43DE9D;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    color: var(--text-primary);
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    min-height: 100vh;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 15% 25%, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1px 1px at 70% 60%, rgba(255,255,255,0.3), transparent),
+      radial-gradient(1px 1px at 85% 15%, rgba(255,255,255,0.4), transparent);
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(7, 11, 22, 0.7);
+    border-bottom: 1px solid var(--card-border);
+  }
+
+  nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+  .logo { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; text-decoration: none; color: var(--text-primary); }
+  .logo span { color: var(--gold); }
+
+  .back-link { color: var(--text-secondary); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .back-link:hover { color: var(--gold); }
+
+  header { padding: 60px 0 30px; }
+  header h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px; }
+  header .updated { color: var(--text-tertiary); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
+  header .intro { color: var(--text-secondary); font-size: 16px; margin-top: 16px; }
+
+  section { padding: 36px 0; }
+
+  .card {
+    background: var(--card-fill);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 20px;
+  }
+
+  .card-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 12px; }
+
+  .card-index {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(236, 197, 108, 0.15);
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .card h2 { font-size: 17px; font-weight: 600; }
+
+  .card p { color: var(--text-secondary); font-size: 15px; }
+  .card ul { color: var(--text-secondary); font-size: 15px; padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+  .card a { color: var(--gold); text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+
+  .contact-cta {
+    background: linear-gradient(135deg, rgba(236, 197, 108, 0.15), rgba(255, 126, 139, 0.1));
+    border: 1px solid rgba(236, 197, 108, 0.25);
+    border-radius: 20px;
+    padding: 32px;
+    text-align: center;
+    margin: 40px 0;
+  }
+
+  .contact-cta h2 { font-size: 18px; margin-bottom: 8px; }
+  .contact-cta p { color: var(--text-secondary); font-size: 14px; margin-bottom: 20px; }
+  .contact-cta a { color: var(--gold); font-weight: 600; text-decoration: none; }
+
+  footer {
+    padding: 30px 0 40px;
+    border-top: 1px solid var(--card-border);
+    margin-top: 40px;
+    text-align: center;
+    color: var(--text-tertiary);
+    font-size: 12px;
+  }
+
+  footer a { color: var(--text-secondary); text-decoration: none; margin: 0 12px; }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="logo">SGP<span>MAX</span></a>
+    <a href="index.html" class="back-link">← Back</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <div class="updated">Last updated · August 25, 2026</div>
+    <h1>Privacy Policy</h1>
+    <p class="intro">SGPMAX ("the App") respects your privacy. This page explains what data is stored on your device and how to reach us.</p>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">1</div>
+        <h2>Data We Store</h2>
+      </div>
+      <p>All goals, contributions, and settings you create are stored locally on your device. We do not transmit your financial data to any server. If you delete the App, your data is removed with it.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">2</div>
+        <h2>Photos &amp; Camera</h2>
+      </div>
+      <p>SGPMAX may ask for access to your Photos library or Camera so you can attach a cover image to a savings goal (for example, the item you're saving for) or save a generated milestone card to your library. These images remain on your device; we never upload them.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">3</div>
+        <h2>Notifications</h2>
+      </div>
+      <p>If you enable Daily Reminders, the App uses Apple's UserNotifications framework to schedule local reminders on your device. No notification content is sent to or received from any server.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">4</div>
+        <h2>Analytics &amp; Tracking</h2>
+      </div>
+      <p>SGPMAX does not include third-party analytics, advertising SDKs, or tracking pixels. We do not collect usage events, device identifiers, or crash reports on our behalf.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">5</div>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>The App is intended for users aged 13 and over. We do not knowingly collect personal information from children. Because all data is stored locally and never transmitted, no information about minors is held by us.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">6</div>
+        <h2>Your Rights</h2>
+      </div>
+      <p>You can at any time:</p>
+      <ul>
+        <li>View, edit, or delete any goal or contribution inside the App.</li>
+        <li>Reset all data from <strong>Settings → Data → Reset All Data</strong>.</li>
+        <li>Revoke notification, photo, or camera permissions from your device's Settings app.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">7</div>
+        <h2>Support Contact</h2>
+      </div>
+      <p>If you have questions about this policy or the App, you can reach us at:</p>
+      <p style="margin-top:10px;"><a href="mailto:Butraminamhegqulad@gmail.com">Butraminamhegqulad@gmail.com</a></p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">8</div>
+        <h2>Changes to This Policy</h2>
+      </div>
+      <p>We may update this notice from time to time. Continued use of the App after changes constitutes acceptance of the revised policy. Material updates will be reflected by a new "Last updated" date at the top of this page.</p>
+    </div>
+
+    <div class="contact-cta">
+      <h2>Questions about your data?</h2>
+      <p>We're a small team and we read every email.</p>
+      <a href="mailto:Butraminamhegqulad@gmail.com">Butraminamhegqulad@gmail.com</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="terms.html">Terms of Use</a>
+  </div>
+  <div style="margin-top:14px;">© 2026 SGPMAX. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

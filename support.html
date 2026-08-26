@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="SGPMAX Support — FAQs, troubleshooting, and how to reach the team." />
+<meta name="theme-color" content="#070B16" />
+<title>Support — SGPMAX</title>
+<style>
+  :root {
+    --bg-top: #070B16;
+    --bg-bottom: #0E152A;
+    --card-fill: rgba(255, 255, 255, 0.055);
+    --card-border: rgba(255, 255, 255, 0.09);
+    --text-primary: rgba(255, 255, 255, 0.96);
+    --text-secondary: rgba(255, 255, 255, 0.60);
+    --text-tertiary: rgba(255, 255, 255, 0.35);
+    --gold: #ECC56C;
+    --mint: #43DE9D;
+    --violet: #937EF6;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    color: var(--text-primary);
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    min-height: 100vh;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1px 1px at 65% 65%, rgba(255,255,255,0.3), transparent),
+      radial-gradient(1px 1px at 88% 20%, rgba(255,255,255,0.4), transparent);
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(7, 11, 22, 0.7);
+    border-bottom: 1px solid var(--card-border);
+  }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+  nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+
+  .logo { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; text-decoration: none; color: var(--text-primary); }
+  .logo span { color: var(--gold); }
+  .back-link { color: var(--text-secondary); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .back-link:hover { color: var(--gold); }
+
+  header { padding: 60px 0 20px; }
+  header h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px; }
+  header .updated { color: var(--text-tertiary); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
+  header .intro { color: var(--text-secondary); font-size: 16px; margin-top: 16px; }
+
+  section { padding: 30px 0; }
+
+  .card {
+    background: var(--card-fill);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 18px;
+  }
+
+  .card h2 { font-size: 18px; font-weight: 600; margin-bottom: 14px; color: var(--text-primary); }
+
+  .faq-item { border-bottom: 1px solid var(--card-border); padding: 16px 0; }
+  .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .faq-item:first-child { padding-top: 0; }
+
+  .faq-q { font-weight: 600; color: var(--text-primary); margin-bottom: 8px; font-size: 15px; }
+  .faq-a { color: var(--text-secondary); font-size: 14px; line-height: 1.65; }
+
+  .topic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  .topic {
+    background: var(--card-fill);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 22px;
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: transform 0.2s, border-color 0.2s;
+    display: block;
+  }
+
+  .topic:hover { transform: translateY(-2px); border-color: rgba(236, 197, 108, 0.3); }
+  .topic h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+  .topic p { color: var(--text-secondary); font-size: 13px; }
+
+  .contact-cta {
+    background: linear-gradient(135deg, rgba(67, 222, 157, 0.15), rgba(147, 126, 246, 0.1));
+    border: 1px solid rgba(67, 222, 157, 0.25);
+    border-radius: 20px;
+    padding: 36px;
+    text-align: center;
+    margin: 30px 0 20px;
+  }
+
+  .contact-cta h2 { font-size: 20px; margin-bottom: 10px; }
+  .contact-cta p { color: var(--text-secondary); font-size: 14px; margin-bottom: 22px; }
+  .contact-cta a {
+    display: inline-block;
+    background: var(--gold);
+    color: #000;
+    padding: 14px 28px;
+    border-radius: 28px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .contact-cta a:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(236, 197, 108, 0.3); }
+
+  .response-note { color: var(--text-tertiary); font-size: 12px; margin-top: 18px; }
+
+  footer {
+    padding: 30px 0 40px;
+    border-top: 1px solid var(--card-border);
+    margin-top: 40px;
+    text-align: center;
+    color: var(--text-tertiary);
+    font-size: 12px;
+  }
+
+  footer a { color: var(--text-secondary); text-decoration: none; margin: 0 12px; }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="logo">SGP<span>MAX</span></a>
+    <a href="index.html" class="back-link">← Back</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <div class="updated">Help &amp; FAQ</div>
+    <h1>Support</h1>
+    <p class="intro">Most questions are answered below. If not, write to us — we read every message.</p>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <section>
+      <div class="topic-grid">
+        <a href="#getting-started" class="topic">
+          <h3>Getting started</h3>
+          <p>Create your first goal, set a deadline, and add a cover image.</p>
+        </a>
+        <a href="#streaks" class="topic">
+          <h3>Streaks &amp; grace</h3>
+          <p>How weekly streaks and grace passes work.</p>
+        </a>
+        <a href="#data" class="topic">
+          <h3>Data &amp; backup</h3>
+          <p>Where your data lives, and how to reset it.</p>
+        </a>
+        <a href="#notifications" class="topic">
+          <h3>Reminders</h3>
+          <p>Daily deposit reminders and permission troubleshooting.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="getting-started">
+      <div class="card">
+        <h2>Getting started</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I create my first goal?</div>
+          <div class="faq-a">Open the dashboard and tap <strong>+</strong>. Give your goal a name, target amount, deadline, and optionally a cover photo from your library or camera.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Can I edit or delete a goal later?</div>
+          <div class="faq-a">Yes. Open any goal to update its name, target, deadline, or contributions. From the goal detail screen you can also archive or delete it.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What happens when I reach a goal?</div>
+          <div class="faq-a">SGPMAX generates a milestone celebration card you can save to your Photos library or share with friends. The goal stays in your history so your total savings reflects it.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="streaks">
+      <div class="card">
+        <h2>Streaks &amp; catch-up plans</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">How is my streak calculated?</div>
+          <div class="faq-a">A "week" counts as on-pace when your net deposits over the last 7 days meet at least 70% of the goal's weekly target. Your streak is the number of consecutive on-pace weeks ending today.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What is a grace pass?</div>
+          <div class="faq-a">You get one grace pass per rolling 30 days. If a recent week falls below pace, SGPMAX uses a grace pass to keep your streak alive — as long as you bounced back the week after.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Why does SGPMAX suggest a catch-up plan?</div>
+          <div class="faq-a">If your actual progress trails the time-based expectation, SGPMAX breaks the gap into a realistic 3-week plan so you can recover without overcommitting in a single week.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="data">
+      <div class="card">
+        <h2>Data &amp; backup</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">Where is my data stored?</div>
+          <div class="faq-a">All goals, contributions, and settings live locally on your device. SGPMAX does not sync to any server.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I reset all my data?</div>
+          <div class="faq-a">Go to <strong>Settings → Data → Reset All Data</strong>. This permanently deletes every goal and contribution. This action cannot be undone.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">If I delete SGPMAX, do I lose my data?</div>
+          <div class="faq-a">Yes — because data is stored only on your device, uninstalling the App removes it. Please reset or back up any data you want to keep before deleting.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notifications">
+      <div class="card">
+        <h2>Reminders &amp; permissions</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">Why aren't my reminders firing?</div>
+          <div class="faq-a">Check three things: (1) the reminder switch is on in <strong>Settings → Reminders</strong>; (2) notifications are allowed for SGPMAX in your device's Settings app; (3) Focus / Do Not Disturb isn't silencing them.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I change the reminder time?</div>
+          <div class="faq-a">In <strong>Settings → Reminders</strong>, tap the time row and pick a new hour. SGPMAX reschedules automatically.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Why does SGPMAX ask for Photos access?</div>
+          <div class="faq-a">Only to attach a cover image to a goal or save a milestone card. We never upload or read other photos.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="contact-cta">
+      <h2>Still need help?</h2>
+      <p>Email us and we'll get back to you, usually within a couple of days.</p>
+      <a href="mailto:Butraminamhegqulad@gmail.com">Butraminamhegqulad@gmail.com</a>
+      <div class="response-note">Response time is typically 1–3 business days.</div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+  </div>
+  <div style="margin-top:14px;">© 2026 SGPMAX. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

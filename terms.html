@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="SGPMAX Terms of Use — the agreement governing your use of the SGPMAX iOS application." />
+<meta name="theme-color" content="#070B16" />
+<title>Terms of Use — SGPMAX</title>
+<style>
+  :root {
+    --bg-top: #070B16;
+    --bg-bottom: #0E152A;
+    --card-fill: rgba(255, 255, 255, 0.055);
+    --card-border: rgba(255, 255, 255, 0.09);
+    --text-primary: rgba(255, 255, 255, 0.96);
+    --text-secondary: rgba(255, 255, 255, 0.60);
+    --text-tertiary: rgba(255, 255, 255, 0.35);
+    --gold: #ECC56C;
+    --coral: #FF7E8B;
+    --mint: #43DE9D;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    color: var(--text-primary);
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    min-height: 100vh;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 25% 35%, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1px 1px at 75% 70%, rgba(255,255,255,0.3), transparent),
+      radial-gradient(1px 1px at 90% 25%, rgba(255,255,255,0.4), transparent);
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(7, 11, 22, 0.7);
+    border-bottom: 1px solid var(--card-border);
+  }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+  nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+
+  .logo { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; text-decoration: none; color: var(--text-primary); }
+  .logo span { color: var(--gold); }
+  .back-link { color: var(--text-secondary); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .back-link:hover { color: var(--gold); }
+
+  header { padding: 60px 0 30px; }
+  header h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px; }
+  header .updated { color: var(--text-tertiary); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; }
+  header .intro { color: var(--text-secondary); font-size: 16px; margin-top: 16px; }
+
+  section { padding: 30px 0; }
+
+  .card {
+    background: var(--card-fill);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 18px;
+  }
+
+  .card-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 12px; }
+  .card-index {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(236, 197, 108, 0.15);
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .card h2 { font-size: 17px; font-weight: 600; }
+  .card p { color: var(--text-secondary); font-size: 15px; }
+  .card ul { color: var(--text-secondary); font-size: 15px; padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+  .card strong { color: var(--text-primary); }
+
+  .acceptance {
+    background: linear-gradient(135deg, rgba(255, 126, 139, 0.15), rgba(236, 197, 108, 0.1));
+    border: 1px solid rgba(236, 197, 108, 0.25);
+    border-radius: 20px;
+    padding: 32px;
+    text-align: center;
+    margin: 40px 0 20px;
+  }
+
+  .acceptance h2 { font-size: 18px; margin-bottom: 10px; }
+  .acceptance p { color: var(--text-secondary); font-size: 14px; margin-bottom: 20px; }
+  .acceptance a {
+    display: inline-block;
+    background: var(--gold);
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 24px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  footer {
+    padding: 30px 0 40px;
+    border-top: 1px solid var(--card-border);
+    margin-top: 40px;
+    text-align: center;
+    color: var(--text-tertiary);
+    font-size: 12px;
+  }
+
+  footer a { color: var(--text-secondary); text-decoration: none; margin: 0 12px; }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="logo">SGP<span>MAX</span></a>
+    <a href="index.html" class="back-link">← Back</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <div class="updated">Last updated · August 25, 2026</div>
+    <h1>Terms of Use</h1>
+    <p class="intro">These Terms govern your use of the SGPMAX iOS application ("the App"). By installing or using the App you agree to the Terms below.</p>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">1</div>
+        <h2>Acceptance of Terms</h2>
+      </div>
+      <p>By downloading, installing, or using SGPMAX, you agree to these Terms of Use and to our <a href="privacy.html" style="color:var(--gold); text-decoration:none;">Privacy Policy</a>. If you do not agree, please do not use the App.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">2</div>
+        <h2>License</h2>
+      </div>
+      <p>SGPMAX grants you a personal, non-exclusive, non-transferable, revocable license to use the App on devices you own or control, subject to these Terms and the Apple Media Services Terms and Conditions.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">3</div>
+        <h2>No Financial Advice</h2>
+      </div>
+      <p>SGPMAX is a personal tracking and motivation tool. The App does <strong>not</strong> provide financial, investment, tax, or legal advice. Streak suggestions, catch-up plans, and projected completion dates are estimates based on your input — they are not guarantees. You are responsible for your own financial decisions.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">4</div>
+        <h2>Your Content</h2>
+      </div>
+      <p>You retain all rights to the goals, contributions, notes, and images you create in the App. Because all content is stored locally on your device, you are responsible for keeping it. We have no access to it and cannot recover it for you.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">5</div>
+        <h2>Acceptable Use</h2>
+      </div>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Reverse engineer, decompile, or attempt to extract the source code of the App, except as permitted by applicable law.</li>
+        <li>Use the App to violate any applicable law or regulation.</li>
+        <li>Use the App in any manner that could damage, disable, or impair our services.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">6</div>
+        <h2>Subscriptions &amp; Purchases (if applicable)</h2>
+      </div>
+      <p>If SGPMAX offers paid features, payments are processed by Apple via in-app purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage subscriptions in your Apple ID account settings. Refund requests are handled by Apple.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">7</div>
+        <h2>Disclaimer of Warranties</h2>
+      </div>
+      <p>The App is provided <strong>"as is"</strong> and <strong>"as available"</strong>, without warranties of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the App will be uninterrupted, error-free, or that calculations will be accurate in every case.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">8</div>
+        <h2>Limitation of Liability</h2>
+      </div>
+      <p>To the maximum extent permitted by law, SGPMAX and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, arising from or related to your use of the App.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">9</div>
+        <h2>Changes to the App or Terms</h2>
+      </div>
+      <p>We may update the App and these Terms from time to time. Continued use of the App after changes constitutes acceptance of the revised Terms. Material updates will be reflected by a new "Last updated" date at the top of this page.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">10</div>
+        <h2>Termination</h2>
+      </div>
+      <p>You may stop using the App at any time by deleting it from your device. We may suspend or discontinue the App at any time, with or without notice. Upon termination, these Terms will no longer apply, but sections that by their nature should survive (such as disclaimers and limitations) will survive.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">11</div>
+        <h2>Governing Law</h2>
+      </div>
+      <p>These Terms are governed by the laws of the jurisdiction in which the developer resides, without regard to conflict-of-law principles.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="card-index">12</div>
+        <h2>Contact</h2>
+      </div>
+      <p>If you have questions about these Terms, please reach us at <a href="mailto:Butraminamhegqulad@gmail.com" style="color:var(--gold); text-decoration:none;">Butraminamhegqulad@gmail.com</a>.</p>
+    </div>
+
+    <div class="acceptance">
+      <h2>Questions about these Terms?</h2>
+      <p>We try to keep our legal language as plain as possible. If anything is unclear, write to us.</p>
+      <a href="mailto:Butraminamhegqulad@gmail.com">Butraminamhegqulad@gmail.com</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+  </div>
+  <div style="margin-top:14px;">© 2026 SGPMAX. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
